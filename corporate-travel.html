@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Corporate Travel Services - Travel Arrangers Uniglobe. The Next Generation of Travel Management." />
+  <meta name="keywords" content="corporate travel, business travel, travel management, uniglobe corporate" />
+  <meta name="author" content="Travel Arrangers Uniglobe" />
+
+  <title>Corporate Travel - Travel Arrangers Uniglobe</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- reCAPTCHA -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/corporate.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <!-- Logo -->
+        <div class="logo-section">
+          <a href="/">
+            <img src="assets/img/logo.png" alt="Travel Arrangers"  />
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <ul class="nav-menu">
+          <li><a href="/">Home</a></li>
+
+          <li class="nav-item">
+            <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="contact-us">Contact Us</a>
+              <a href="about-uniglobe">About Uniglobe</a>
+              <a href="terms-and-conditions">Terms & Conditions</a>
+            </div>
+          </li>
+
+          <li><a href="corporate-travel">Corporate Travel</a></li>
+
+          <li><a href="profile">Profile</a></li>
+
+          <li class="nav-item">
+            <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="vacation-packages">Vacation Packages</a>
+              <a href="cruises">Cruises</a>
+              <a href="luxury-travel">Luxury Travel</a>
+              <a href="adventure-travel">Adventure Travel</a>
+              <a href="group-travel">Group Travel</a>
+              <a href="canadian-tours-and-trips">Canadian Tours and Trips</a>
+            </div>
+          </li>
+
+          <li><a href="destinations">Destinations</a></li>
+
+          <li><a href="before-you-go">Before You Go</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/">Home</a>
+
+    <div class="mobile-nav-item">
+      <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="contact-us" class="submenu-item">Contact Us</a>
+        <a href="about-uniglobe" class="submenu-item">About Uniglobe</a>
+        <a href="terms-and-conditions" class="submenu-item">Terms & Conditions</a>
+      </div>
+    </div>
+
+    <a href="corporate-travel">Corporate Travel</a>
+
+    <a href="profile">Profile</a>
+
+    <div class="mobile-nav-item">
+      <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="vacation-packages" class="submenu-item">Vacation Packages</a>
+        <a href="cruises" class="submenu-item">Cruises</a>
+        <a href="luxury-travel" class="submenu-item">Luxury Travel</a>
+        <a href="adventure-travel" class="submenu-item">Adventure Travel</a>
+        <a href="group-travel" class="submenu-item">Group Travel</a>
+        <a href="canadian-tours-and-trips" class="submenu-item">Canadian Tours and Trips</a>
+      </div>
+    </div>
+
+    <a href="destinations">Destinations</a>
+
+
+    <a href="before-you-go">Before You Go</a>
+  </div>
+
+  <!-- Corporate Hero Section -->
+  <section class="corporate-hero">
+    <div class="corporate-hero-overlay"></div>
+    <div class="corporate-hero-content">
+      <h1>CORPORATE TRAVEL</h1>
+    </div>
+  </section>
+
+  <!-- Main Content Section -->
+  <section class="corporate-main-section">
+    <div class="container">
+      <!-- Corporate Travel Consultation Form -->
+      <div class="form-section">
+        <h2 class="form-section-title">
+          Schedule Your Private Corporate Travel Strategy Session
+        </h2>
+
+        <form id="corporate-demo-form" class="corporate-form">
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <input type="text" id="demoFirstName" name="demoFirstName" placeholder="First Name: *" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="demoLastName" name="demoLastName" placeholder="Last Name: *" required />
+            </div>
+            <div class="form-group">
+              <input type="tel" id="demoPhone" name="demoPhone" placeholder="Phone Number: *" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="email" id="demoEmail" name="demoEmail" placeholder="Email Address: *" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="demoCompany" name="demoCompany" placeholder="Company/Website: *" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <select id="demoProvince" name="demoProvince" required>
+                <option value="">Province/State: *</option>
+                <option value="ON">Ontario</option>
+                <option value="QC">Quebec</option>
+                <option value="BC">British Columbia</option>
+                <option value="AB">Alberta</option>
+                <option value="MB">Manitoba</option>
+                <option value="SK">Saskatchewan</option>
+                <option value="NS">Nova Scotia</option>
+                <option value="NB">New Brunswick</option>
+                <option value="MA">Massachusetts</option>
+                <option value="NY">New York</option>
+                <option value="CA">California</option>
+                <option value="TX">Texas</option>
+                <option value="FL">Florida</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <select id="demoCountry" name="demoCountry" required>
+                <option value="">Country: *</option>
+                <option value="Canada">Canada</option>
+                <option value="USA">United States</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <textarea id="demoRequirements" name="demoRequirements" rows="6"
+              placeholder="Outline your specific Online Booking and Travel Compliance requirements... *"
+              required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label-main">Select Your Primary Business Travel Corridors ... *</label>
+            <div class="destinations-grid">
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Canada" />
+                <span>Canada</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="USA" />
+                <span>USA</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Central/South America" />
+                <span>Central/South America</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Europe" />
+                <span>Europe</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Asia" />
+                <span>Asia</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Africa" />
+                <span>Africa</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Australia/New Zealand" />
+                <span>Australia/New Zealand</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Pacific" />
+                <span>Pacific</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Antarctica" />
+                <span>Antarctica</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="demoDestinations[]" value="Artic/Greenland" />
+                <span>Artic/Greenland</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+
+      <!-- Next Generation Section -->
+      <div class="next-gen-section">
+        <div class="next-gen-grid">
+          <div class="next-gen-image">
+            <img src="/assets/img/corporate-travelers.png" alt="Uniglobe Travel" />
+          </div>
+          <div class="next-gen-content">
+            <div class="uniglobe-logo-text">
+              <span class="uniglobe-dark">Uniglobe</span><span class="uniglobe-teal">Travel</span>
+            </div>
+            <h2>The Next Generation of Global Travel Management</h2>
+            <p>
+              In an era defined by rapid digital transformation, agility and precision are paramount. We deliver an
+              integrated travel ecosystem that synthesizes best-in-class pricing, sophisticated data intelligence, and
+              unrivaled personal advocacy.
+            </p>
+            <p>
+              Whether you require high-touch concierge support or a robust, self-service digital platform,
+              <a href="about-uniglobe" class="link-teal">Uniglobe</a> ensures seamless execution at every
+              touchpoint. We don't just manage reservations; we stand behind every journey, mitigating risk and
+              optimizing your travel investment with absolute transparency.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Newsletter Subscription Form -->
+      <div class="newsletter-section">
+        <h3>
+          Subscribe to The Exclusive Corporate Insider—Uniglobe's Executive Monthly Briefing.
+        </h3>
+
+        <form id="newsletter-form" class="newsletter-form">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="newsFirstName" name="newsFirstName" placeholder="First Name: *" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="newsLastName" name="newsLastName" placeholder="Last Name: *" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="newsEmail" name="newsEmail" placeholder="Email Address *" required />
+          </div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <!-- Brand Logo -->
+        <img src="assets/img/logo.png" alt="Travel Arrangers" class="footer-logo" />
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <a href="privacy-policy">Privacy Policy</a>
+          <a href="terms-and-conditions">Terms & Conditions</a>
+          <a href="contact-us">Contact Us</a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <a href="https://www.facebook.com/travelarrangers.ca" aria-label="Facebook" target="_blank"><i
+              class="fab fa-facebook"></i></a>
+          <a href="https://x.com/travelarrangers" aria-label="Twitter" target="_blank"><i
+              class="fab fa-twitter"></i></a>
+        </div>
+
+        <!-- TICO Registration -->
+        <div class="tico-section">
+          <img src="assets/img/tico-logo.jpeg" alt="TICO Registration" class="tico-logo" />
+           <img
+              src="assets/img/iata.jpeg"
+              alt="IATA Registration"
+              width="50"
+              class="IATA-logo"
+            />
+        </div>
+
+        <!-- Copyright -->
+        <p class="footer-copyright">
+          © 2001 – 2026 UNIGLOBE Travel International Limited Partnership<br />
+          All agencies independently owned and operated.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/corporate.js"></script>
+</body>
+
+</html>

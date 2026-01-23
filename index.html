@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Travel Arrangers Uniglobe - Your trusted travel partner for corporate travel, vacation packages, and travel insurance." />
+  <meta name="keywords" content="travel, uniglobe, travel insurance, vacation packages, corporate travel" />
+  <meta name="author" content="Travel Arrangers Uniglobe" />
+
+  <title>Travel Arrangers Uniglobe - Your Trusted Travel Partner</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <!-- Logo -->
+        <div class="logo-section">
+          <a href="/">
+            <img src="assets/img/logo.png" alt="Travel Arrangers"  />
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <ul class="nav-menu">
+          <li><a href="/">Home</a></li>
+
+          <li class="nav-item">
+            <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="contact-us">Contact Us</a>
+              <a href="about-uniglobe">About Uniglobe</a>
+              <a href="terms-and-conditions">Terms & Conditions</a>
+            </div>
+          </li>
+
+          <li><a href="corporate-travel">Corporate Travel</a></li>
+          <li><a href="profile">Profile</a></li>
+
+          <li class="nav-item">
+            <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="vacation-packages">Vacation Packages</a>
+              <a href="cruises">Cruises</a>
+              <a href="luxury-travel">Luxury Travel</a>
+              <a href="adventure-travel">Adventure Travel</a>
+              <a href="group-travel">Group Travel</a>
+              <a href="canadian-tours-and-trips">Canadian Tours and Trips</a>
+            </div>
+          </li>
+
+          <li><a href="destinations">Destinations</a></li>
+
+          <li><a href="before-you-go">Before You Go</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/">Home</a>
+
+    <div class="mobile-nav-item">
+      <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="contact-us" class="submenu-item">Contact Us</a>
+        <a href="about-uniglobe" class="submenu-item">About Uniglobe</a>
+        <a href="terms-and-conditions" class="submenu-item">Terms & Conditions</a>
+      </div>
+    </div>
+
+    <a href="corporate-travel">Corporate Travel</a>
+
+    <a href="profile">Profile</a>
+
+    <div class="mobile-nav-item">
+      <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="vacation-packages" class="submenu-item">Vacation Packages</a>
+        <a href="cruises" class="submenu-item">Cruises</a>
+        <a href="luxury-travel" class="submenu-item">Luxury Travel</a>
+        <a href="adventure-travel" class="submenu-item">Adventure Travel</a>
+        <a href="group-travel" class="submenu-item">Group Travel</a>
+        <a href="canadian-tours-and-trips" class="submenu-item">Canadian Tours and Trips</a>
+      </div>
+    </div>
+
+    <a href="destinations">Destinations</a>
+
+
+    <a href="before-you-go">Before You Go</a>
+  </div>
+
+  <!-- Hero Slider -->
+  <section id="home" class="hero-slider">
+    <!-- Slide 1 -->
+    <div class="slide active" style="background-image: url('/assets/img/hero-banner-1.png')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <h1>Elevate Your Travel Experience</h1>
+          <p>Bespoke journeys and corporate travel solutions tailored to your exacting standards</p>
+          <a href="contact-us" class="btn-primary">Plan Your Journey</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" style="background-image: url('/assets/img/hero-banner-2.png')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <h1>Travel with Unrivaled Confidence</h1>
+          <p>
+            <span class="travel-well">Travel well</span>
+          </p>
+          <a href="#insurance" class="btn-primary">Explore Premium Protection</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" style="background-image: url('/assets/img/hero-banner-3.png')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <h1>Uncover Extraordinary Destinations</h1>
+          <p>Curated experiences across the globe's most captivating locations</p>
+          <a href="#vacations" class="btn-primary">View Destinations</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Navigation Dots -->
+    <div class="slider-dots">
+      <button class="slider-dot active" data-slide="0"></button>
+      <button class="slider-dot" data-slide="1"></button>
+      <button class="slider-dot" data-slide="2"></button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section bg-dark">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-title brand-font">Travel Arrangers Uniglobe</div>
+        <p class="section-subtitle">
+          Your Premier Travel Intelligence Partner. We redefine the travel experience through seamless integration,
+          expert advocacy with global suppliers, and personalized support that anticipates your every journey.
+        </p>
+        <p class="section-subtitle mt-4">
+          In an evolving global landscape, we serve as your steadfast guide—ensuring every journey is smooth, secure,
+          and exceptional.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800" alt="Airport Terminal" />
+        </div>
+        <div class="about-text">
+          <h3>Why Partner with Travel Arrangers?</h3>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <i class="fas fa-check-circle feature-icon"></i>
+              <div class="feature-content">
+                <strong>Elite Strategy & Advisory</strong>
+                <p>
+                  Bespoke travel consultancy designed to optimize your unique business objectives.
+                </p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <i class="fas fa-check-circle feature-icon"></i>
+              <div class="feature-content">
+                <strong>Seamless Logistics Management</strong>
+                <p>
+                  Achieve the perfect balance of powerful technology and high-touch personal service.
+                </p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <i class="fas fa-check-circle feature-icon"></i>
+              <div class="feature-content">
+                <strong>Global Leverage & Value</strong>
+                <p>
+                  Maximize your travel investment through our extensive institutional industry partnerships.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technology Section -->
+  <section class="section bg-gray">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title brand-font">Travel Technology</h2>
+        <p class="section-subtitle" style="color: var(--primary-color)">
+          Our sophisticated digital architecture empowers you with efficient, high-performance travel management.
+          Designed for the modern business landscape, our tools offer unparalleled precision, flexibility, and real-time
+          oversight of your journey.
+        </p>
+      </div>
+
+      <div class="tech-grid">
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-laptop"></i>
+          </div>
+          <h3>Online Booking</h3>
+          <p>
+            Book flights, hotels, and car rentals 24/7 through our advanced
+            platform.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile Access</h3>
+          <p>
+            Manage your travel plans on the go with our mobile-friendly
+            solutions.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Expert assistance whenever you need it, wherever you are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="section bg-dark">
+    <div class="container">
+      <div class="services-grid">
+        <a href="corporate-travel" class="service-card">
+          <img src="/assets/img/corporate-travelers.png" alt="Corporate Travel" />
+          <div class="service-overlay">
+            <div class="service-content">
+              <h3>Corporate Travel</h3>
+              <p>Business solutions</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="our-services.html" class="service-card">
+          <img src="/assets/img/our-services.png" alt="Our Services" />
+          <div class="service-overlay">
+            <div class="service-content">
+              <h3>Our Services</h3>
+              <p>Comprehensive coverage</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="/vacation-packages" class="service-card">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&h=300&fit=crop"
+            alt="Vacation Packages" />
+          <div class="service-overlay">
+            <div class="service-content">
+              <h3>Vacation Packages</h3>
+              <p>Dream destinations</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="/contact-us" class="service-card">
+          <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400&h=300&fit=crop"
+            alt="Expert Support" />
+          <div class="service-overlay">
+            <div class="service-content">
+              <h3>Expert Support</h3>
+              <p>Always here for you</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Negotiated Rates Section -->
+  <section class="section bg-dark">
+    <div class="container">
+      <div class="negotiated-rates-grid">
+        <div class="negotiated-content">
+          <h2 class="section-title" style="text-align: left; font-size: 2rem; color: var(--white)">
+            Are You Maximizing Your Strategic Advantage?
+          </h2>
+          <p style="
+                color: var(--white);
+                margin-bottom: 1.5rem;
+                line-height: 1.7;
+                opacity: 0.8;
+              ">
+            Without a sophisticated negotiated rate program, your organization may be overlooking significant hidden
+            value in air, hospitality, and ground transportation procurement.
+          </p>
+          <p style="color: var(--white); line-height: 1.7; opacity: 0.8">
+            We empower you with the data intelligence and global scale necessary to secure institutional-grade
+            pricing—delivering exclusive access and sustainable bottom-line impact.
+          </p>
+        </div>
+        <div class="negotiated-image">
+          <img src="/assets/img/negotiated-rates.png" alt="Business Meeting" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact" class="section bg-gray cta-section">
+    <div class="container">
+      <h2>Begin Your Curated Journey</h2>
+      <p>
+        Engage our travel advisors today to experience travel management redefined.
+      </p>
+      <a href="tel:1-416-441-2601" class="btn-primary">Connect with an Expert</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <!-- Brand Logo -->
+        <img src="assets/img/logo.png" alt="Travel Arrangers" class="footer-logo" />
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <a href="privacy-policy">Privacy Policy</a>
+          <a href="terms-and-conditions">Terms & Conditions</a>
+          <a href="contact-us">Contact Us</a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <a href="https://www.facebook.com/travelarrangers.ca" aria-label="Facebook" target="_blank"><i
+              class="fab fa-facebook"></i></a>
+          <a href="https://x.com/travelarrangers" aria-label="Twitter" target="_blank"><i
+              class="fab fa-twitter"></i></a>
+        </div>
+
+        <!-- TICO Registration -->
+        <div class="tico-section">
+          <img src="assets/img/tico-logo.jpeg" alt="TICO Registration" class="tico-logo" />
+ <img
+              src="assets/img/iata.jpeg"
+              alt="IATA Registration"
+              width="50"
+              class="IATA-logo"
+            />
+        </div>
+
+        <!-- Copyright -->
+        <p class="footer-copyright">
+          © 2001 – 2026 UNIGLOBE Travel International Limited Partnership<br />
+          All agencies independently owned and operated.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

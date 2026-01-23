@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Traveler Profile Form - Travel Arrangers Uniglobe. Create your personal travel profile for seamless booking." />
+  <meta name="keywords" content="traveler profile, travel form, personal profile, travel arrangers" />
+  <meta name="author" content="Travel Arrangers Uniglobe" />
+
+  <title>Traveler Profile - Travel Arrangers Uniglobe</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/profile.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <!-- Logo -->
+        <div class="logo-section">
+          <a href="/">
+            <img src="assets/img/logo.png" alt="Travel Arrangers"  />
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <ul class="nav-menu">
+          <li><a href="/">Home</a></li>
+
+          <li class="nav-item">
+            <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="contact-us">Contact Us</a>
+              <a href="about-uniglobe">About Uniglobe</a>
+              <a href="terms-and-conditions">Terms & Conditions</a>
+            </div>
+          </li>
+
+          <li><a href="corporate-travel">Corporate Travel</a></li>
+
+          <li><a href="profile">Profile</a></li>
+
+          <li class="nav-item">
+            <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="vacation-packages">Vacation Packages</a>
+              <a href="cruises">Cruises</a>
+              <a href="luxury-travel">Luxury Travel</a>
+              <a href="adventure-travel">Adventure Travel</a>
+              <a href="group-travel">Group Travel</a>
+              <a href="canadian-tours-and-trips">Canadian Tours and Trips</a>
+            </div>
+          </li>
+
+          <li><a href="destinations">Destinations</a></li>
+
+          <li><a href="before-you-go">Before You Go</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/">Home</a>
+
+    <div class="mobile-nav-item">
+      <a href="about-us">About Us <i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="contact-us" class="submenu-item">Contact Us</a>
+        <a href="about-uniglobe" class="submenu-item">About Uniglobe</a>
+        <a href="terms-and-conditions" class="submenu-item">Terms & Conditions</a>
+      </div>
+    </div>
+
+    <a href="corporate-travel">Corporate Travel</a>
+
+    <a href="profile">Profile</a>
+
+    <div class="mobile-nav-item">
+      <a href="javascript:;">Leisure Travel<i class="fas fa-chevron-down"></i></a>
+      <div class="mobile-dropdown-content">
+        <a href="vacation-packages" class="submenu-item">Vacation Packages</a>
+        <a href="cruises" class="submenu-item">Cruises</a>
+        <a href="luxury-travel" class="submenu-item">Luxury Travel</a>
+        <a href="adventure-travel" class="submenu-item">Adventure Travel</a>
+        <a href="group-travel" class="submenu-item">Group Travel</a>
+        <a href="canadian-tours-and-trips" class="submenu-item">Canadian Tours and Trips</a>
+      </div>
+    </div>
+
+    <a href="destinations">Destinations</a>
+
+
+    <a href="before-you-go">Before You Go</a>
+  </div>
+
+  <!-- Profile Hero Section -->
+  <section class="profile-hero">
+    <div class="profile-hero-overlay"></div>
+    <div class="profile-hero-content">
+      <h1>TRAVELER PROFILE</h1>
+    </div>
+  </section>
+
+  <!-- Profile Form Section -->
+  <section class="profile-form-section">
+    <div class="container">
+      <div class="form-container">
+        <h2>Personal Profile Form</h2>
+        <p class="form-notice">
+          It is important that the name on your passport match the name in
+          which you have booked all of your travel.
+        </p>
+
+        <form id="profile-form" class="profile-form" method="POST">
+          <!-- Company Information -->
+          <div class="form-group">
+            <input type="text" id="companyName" name="companyName" placeholder="Company Name *" required />
+          </div>
+
+          <!-- Personal Information -->
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="lastName" name="lastName" placeholder="Last Name *" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="firstName" name="firstName" placeholder="First Name *" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="middleName" name="middleName" placeholder="Middle Name" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="nickname" name="nickname" placeholder="Nickname" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <select id="title" name="title" required>
+                <option value="">Title *</option>
+                <option value="Mr.">Mr.</option>
+                <option value="Mrs.">Mrs.</option>
+                <option value="Ms.">Ms.</option>
+                <option value="Miss.">Miss.</option>
+                <option value="Dr.">Dr.</option>
+                <option value="Rev.">Rev.</option>
+                <option value="Mx">Mx</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <select id="gender" name="gender" required>
+                <option value="">Gender *</option>
+                <option value="F">F</option>
+                <option value="M">M</option>
+                <option value="X">X</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Date of Birth -->
+          <h3 class="section-title">Date of Birth</h3>
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <select id="dobDate" name="dobDate" required>
+                <option value="">Date *</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+                <option value="31">31</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <select id="dobMonth" name="dobMonth" required>
+                <option value="">Month *</option>
+                <option value="Jan">Jan</option>
+                <option value="Feb">Feb</option>
+                <option value="Mar">Mar</option>
+                <option value="Apr">Apr</option>
+                <option value="May">May</option>
+                <option value="Jun">Jun</option>
+                <option value="Jul">Jul</option>
+                <option value="Aug">Aug</option>
+                <option value="Sep">Sep</option>
+                <option value="Oct">Oct</option>
+                <option value="Nov">Nov</option>
+                <option value="Dec">Dec</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <input type="text" id="dobYear" name="dobYear" placeholder="Year *" required />
+            </div>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="form-group">
+            <input type="tel" id="cellNumber" name="cellNumber" placeholder="Cell Number *" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="tel" id="homeTelephone" name="homeTelephone" placeholder="Home Telephone" />
+            </div>
+            <div class="form-group">
+              <input type="tel" id="businessNumber" name="businessNumber" placeholder="Business Number" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="extension" name="extension" placeholder="Extension" />
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Email Address *" required />
+            </div>
+          </div>
+
+          <!-- Company Address -->
+          <h3 class="section-title">Company Address (if different)</h3>
+          <div class="form-group">
+            <input type="text" id="companyAddress" name="companyAddress"
+              placeholder="Address if different from your Company" />
+          </div>
+
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <input type="text" id="companyCity" name="companyCity" placeholder="City" />
+            </div>
+            <div class="form-group">
+              <select id="companyState" name="companyState">
+                <option value="">States & Provinces</option>
+                <option>Alabama</option>
+                <option>Alaska</option>
+                <option>Alberta</option>
+                <option>Arizona</option>
+                <option>Arkansas</option>
+                <option>British Columbia</option>
+                <option>California</option>
+                <option>Colorado</option>
+                <option>Connecticut</option>
+                <option>Delaware</option>
+                <option>Florida</option>
+                <option>Georgia</option>
+                <option>Hawaii</option>
+                <option>Idaho</option>
+                <option>Illinois</option>
+                <option>Indiana</option>
+                <option>Iowa</option>
+                <option>Kansas</option>
+                <option>Kentucky</option>
+                <option>Louisiana</option>
+                <option>Maine</option>
+                <option>Manitoba</option>
+                <option>Maryland</option>
+                <option>Massachusetts</option>
+                <option>Michigan</option>
+                <option>Minnesota</option>
+                <option>Mississippi</option>
+                <option>Missouri</option>
+                <option>Montana</option>
+                <option>Nebraska</option>
+                <option>Nevada</option>
+                <option>New Brunswick</option>
+                <option>Newfoundland and Labrador</option>
+                <option>New Hampshire</option>
+                <option>New Jersey</option>
+                <option>New Mexico</option>
+                <option>New York</option>
+                <option>North Carolina</option>
+                <option>North Dakota</option>
+                <option>Northwest Territories</option>
+                <option>Nova Scotia</option>
+                <option>Nunavut</option>
+                <option>Ohio</option>
+                <option>Oklahoma</option>
+                <option>Ontario</option>
+                <option>Oregon</option>
+                <option>Pennsylvania</option>
+                <option>Prince Edward Island</option>
+                <option>Quebec</option>
+                <option>Rhode Island</option>
+                <option>Saskatchewan</option>
+                <option>South Carolina</option>
+                <option>South Dakota</option>
+                <option>Tennessee</option>
+                <option>Texas</option>
+                <option>Utah</option>
+                <option>Vermont</option>
+                <option>Virginia</option>
+                <option>Washington</option>
+                <option>West Virginia</option>
+                <option>Wisconsin</option>
+                <option>Wyoming</option>
+                <option>Yukon</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <input type="text" id="companyPostalCode" name="companyPostalCode" placeholder="Postal Code" />
+            </div>
+          </div>
+
+          <!-- Home Address -->
+          <h3 class="section-title">Home Address</h3>
+          <div class="form-group">
+            <input type="text" id="homeAddress" name="homeAddress" placeholder="Home Address" />
+          </div>
+
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <input type="text" id="homeCity" name="homeCity" placeholder="City" />
+            </div>
+            <div class="form-group">
+              <select id="homeState" name="homeState">
+                <option value="">States & Provinces</option>
+                <option>Alabama</option>
+                <option>Alaska</option>
+                <option>Alberta</option>
+                <option>Arizona</option>
+                <option>Arkansas</option>
+                <option>British Columbia</option>
+                <option>California</option>
+                <option>Colorado</option>
+                <option>Connecticut</option>
+                <option>Delaware</option>
+                <option>Florida</option>
+                <option>Georgia</option>
+                <option>Hawaii</option>
+                <option>Idaho</option>
+                <option>Illinois</option>
+                <option>Indiana</option>
+                <option>Iowa</option>
+                <option>Kansas</option>
+                <option>Kentucky</option>
+                <option>Louisiana</option>
+                <option>Maine</option>
+                <option>Manitoba</option>
+                <option>Maryland</option>
+                <option>Massachusetts</option>
+                <option>Michigan</option>
+                <option>Minnesota</option>
+                <option>Mississippi</option>
+                <option>Missouri</option>
+                <option>Montana</option>
+                <option>Nebraska</option>
+                <option>Nevada</option>
+                <option>New Brunswick</option>
+                <option>Newfoundland and Labrador</option>
+                <option>New Hampshire</option>
+                <option>New Jersey</option>
+                <option>New Mexico</option>
+                <option>New York</option>
+                <option>North Carolina</option>
+                <option>North Dakota</option>
+                <option>Northwest Territories</option>
+                <option>Nova Scotia</option>
+                <option>Nunavut</option>
+                <option>Ohio</option>
+                <option>Oklahoma</option>
+                <option>Ontario</option>
+                <option>Oregon</option>
+                <option>Pennsylvania</option>
+                <option>Prince Edward Island</option>
+                <option>Quebec</option>
+                <option>Rhode Island</option>
+                <option>Saskatchewan</option>
+                <option>South Carolina</option>
+                <option>South Dakota</option>
+                <option>Tennessee</option>
+                <option>Texas</option>
+                <option>Utah</option>
+                <option>Vermont</option>
+                <option>Virginia</option>
+                <option>Washington</option>
+                <option>West Virginia</option>
+                <option>Wisconsin</option>
+                <option>Wyoming</option>
+                <option>Yukon</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <input type="text" id="homePostalCode" name="homePostalCode" placeholder="Postal Code" />
+            </div>
+          </div>
+
+          <!-- Admin Assistant Information -->
+          <h3 class="section-title">Admin Assistant Information</h3>
+          <div class="form-group">
+            <input type="text" id="adminName" name="adminName" placeholder="Admin Assistant Name" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="tel" id="adminTelephone" name="adminTelephone" placeholder="Admin Assistant Telephone" />
+            </div>
+            <div class="form-group">
+              <input type="email" id="adminEmail" name="adminEmail" placeholder="Admin Assistant Email" />
+            </div>
+          </div>
+
+          <!-- Passport Information -->
+          <h3 class="section-title">Passport Information</h3>
+          <div class="form-group">
+            <select id="citizenship" name="citizenship">
+              <option value="">Citizenship</option>
+              <option>Canada</option>
+              <option>United States of America</option>
+              <option>United Kingdom</option>
+              <option>Australia</option>
+              <option>Afghanistan</option>
+              <option>Albania</option>
+              <option>Algeria</option>
+              <option>Argentina</option>
+              <option>Austria</option>
+              <option>Bangladesh</option>
+              <option>Belgium</option>
+              <option>Brazil</option>
+              <option>Bulgaria</option>
+              <option>China</option>
+              <option>Colombia</option>
+              <option>Denmark</option>
+              <option>Egypt</option>
+              <option>Finland</option>
+              <option>France</option>
+              <option>Germany</option>
+              <option>Greece</option>
+              <option>Hong Kong</option>
+              <option>India</option>
+              <option>Indonesia</option>
+              <option>Iran</option>
+              <option>Iraq</option>
+              <option>Ireland</option>
+              <option>Israel</option>
+              <option>Italy</option>
+              <option>Japan</option>
+              <option>Jordan</option>
+              <option>Kenya</option>
+              <option>Korea, South</option>
+              <option>Malaysia</option>
+              <option>Mexico</option>
+              <option>Netherlands</option>
+              <option>New Zealand</option>
+              <option>Nigeria</option>
+              <option>Norway</option>
+              <option>Pakistan</option>
+              <option>Philippines</option>
+              <option>Poland</option>
+              <option>Portugal</option>
+              <option>Russia</option>
+              <option>Saudi Arabia</option>
+              <option>Singapore</option>
+              <option>South Africa</option>
+              <option>Spain</option>
+              <option>Sweden</option>
+              <option>Switzerland</option>
+              <option>Taiwan</option>
+              <option>Thailand</option>
+              <option>Turkey</option>
+              <option>Ukraine</option>
+              <option>United Arab Emirates</option>
+              <option>Vietnam</option>
+            </select>
+          </div>
+
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <input type="date" id="passportExpiry" name="passportExpiry" placeholder="Passport Expiry" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="passportNumber" name="passportNumber" placeholder="Passport Number" />
+            </div>
+            <div class="form-group">
+              <input type="date" id="passportIssue" name="passportIssue" placeholder="Passport Issue Date" />
+            </div>
+          </div>
+
+          <!-- Nexus Card Information -->
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="nexusNumber" name="nexusNumber" placeholder="Nexus Card Number" />
+            </div>
+            <div class="form-group">
+              <input type="date" id="nexusExpiry" name="nexusExpiry" placeholder="Nexus Card Expiry" />
+            </div>
+          </div>
+
+          <!-- Traveler Preferences -->
+          <h3 class="section-title">
+            Traveler Preferences (Click on all that apply)
+          </h3>
+
+          <h4 class="preference-title">Airline Seat Preference</h4>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" name="airlineSeat[]" value="Front" />
+              <span>Front</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="airlineSeat[]" value="Back" />
+              <span>Back</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="airlineSeat[]" value="Bulkhead" />
+              <span>Bulkhead</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="airlineSeat[]" value="Aisle" />
+              <span>Aisle</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="airlineSeat[]" value="Window" />
+              <span>Window</span>
+            </label>
+          </div>
+
+          <h4 class="preference-title">Hotel Room Preference</h4>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="Non-smoking" />
+              <span>Non-smoking</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="Smoking" />
+              <span>Smoking</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="High Floor" />
+              <span>High Floor</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="Lower Floor" />
+              <span>Lower Floor</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="Away from elevators" />
+              <span>Away from elevators</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="hotelRoom[]" value="Accessible Room" />
+              <span>Accessible Room</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="otherRoomReq" name="otherRoomReq" placeholder="Other Room Requirements" />
+          </div>
+
+          <h4 class="preference-title">Special Meals</h4>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Diabetic" />
+              <span>Diabetic</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Kosher" />
+              <span>Kosher</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Fruit Platter" />
+              <span>Fruit Platter</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Low Calorie" />
+              <span>Low Calorie</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Low Cholesterol" />
+              <span>Low Cholesterol</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Low Sodium" />
+              <span>Low Sodium</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Muslim" />
+              <span>Muslim</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="specialMeals[]" value="Vegetarian" />
+              <span>Vegetarian</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="otherMealReq" name="otherMealReq" placeholder="Other Meal Requirements" />
+          </div>
+
+          <h4 class="preference-title">Car Preferences</h4>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" name="carPref[]" value="Compact" />
+              <span>Compact</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="carPref[]" value="Midsize" />
+              <span>Midsize</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="carPref[]" value="Full Size" />
+              <span>Full Size</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="carPref[]" value="Non-Smoking" />
+              <span>Non-Smoking</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="carPref[]" value="Smoking" />
+              <span>Smoking</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="otherCarReq" name="otherCarReq" placeholder="Other Car Requirements" />
+          </div>
+
+          <!-- Frequent Flyer Programs -->
+          <h3 class="section-title">Frequent Flyer Programs</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="airline1" name="airline1" placeholder="Airline Name & Frequent Flyer Number #1" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="airlineStatus1" name="airlineStatus1" placeholder="Status #1" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="airline2" name="airline2" placeholder="Airline Name & Frequent Flyer Number #2" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="airlineStatus2" name="airlineStatus2" placeholder="Status #2" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="airline3" name="airline3" placeholder="Airline Name & Frequent Flyer Number #3" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="airlineStatus3" name="airlineStatus3" placeholder="Status #3" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="airline4" name="airline4" placeholder="Airline Name & Frequent Flyer Number #4" />
+            </div>
+            <div class="form-group">
+              <input type="text" id="airlineStatus4" name="airlineStatus4" placeholder="Status #4" />
+            </div>
+          </div>
+
+          <!-- Hotel Programs -->
+          <h3 class="section-title">Hotel Loyalty Programs</h3>
+          <div class="form-group">
+            <input type="text" id="hotel1" name="hotel1" placeholder="Hotel Name & Frequent Hotel Number #1" />
+          </div>
+          <div class="form-group">
+            <input type="text" id="hotel2" name="hotel2" placeholder="Hotel Name & Frequent Hotel Number #2" />
+          </div>
+          <div class="form-group">
+            <input type="text" id="hotel3" name="hotel3" placeholder="Hotel Name & Frequent Hotel Number #3" />
+          </div>
+
+          <!-- Car Rental Programs -->
+          <h3 class="section-title">Car Rental Loyalty Programs</h3>
+          <div class="form-group">
+            <input type="text" id="carRental1" name="carRental1"
+              placeholder="Car Rental Company & Frequent Car Rental Number #1" />
+          </div>
+          <div class="form-group">
+            <input type="text" id="carRental2" name="carRental2"
+              placeholder="Car Rental Company & Frequent Car Rental Number #2" />
+          </div>
+          <div class="form-group">
+            <input type="text" id="carRental3" name="carRental3"
+              placeholder="Car Rental Company & Frequent Car Rental Number #3" />
+          </div>
+
+          <!-- Other Information -->
+          <div class="form-group">
+            <textarea id="otherInfo" name="otherInfo" rows="4" placeholder="Other Information (Optional)"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <!-- Brand Logo -->
+        <img src="assets/img/logo.png" alt="Travel Arrangers" class="footer-logo" />
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <a href="privacy-policy">Privacy Policy</a>
+          <a href="terms-and-conditions">Terms & Conditions</a>
+          <a href="contact-us">Contact Us</a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <a href="https://www.facebook.com/travelarrangers.ca" aria-label="Facebook" target="_blank"><i
+              class="fab fa-facebook"></i></a>
+          <a href="https://x.com/travelarrangers" aria-label="Twitter" target="_blank"><i
+              class="fab fa-twitter"></i></a>
+        </div>
+
+        <!-- TICO Registration -->
+        <div class="tico-section">
+          <img src="assets/img/tico-logo.jpeg" alt="TICO Registration" class="tico-logo" />
+ <img
+              src="assets/img/iata.jpeg"
+              alt="IATA Registration"
+              width="50"
+              class="IATA-logo"
+            />
+        </div>
+
+        <!-- Copyright -->
+        <p class="footer-copyright">
+          © 2001 – 2026 UNIGLOBE Travel International Limited Partnership<br />
+          All agencies independently owned and operated.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/profile.js"></script>
+</body>
+
+</html>

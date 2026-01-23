@@ -1,0 +1,113 @@
+/* Privacy Policy Page Specific Styles */
+
+/* Hero Section */
+.privacy-hero {
+    position: relative;
+    height: 350px;
+    background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1600&fit=crop');
+    /* Abstract Blue */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    /* Offset for fixed navbar */
+}
+
+.privacy-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(21, 30, 71, 0.7);
+    /* Match primary-color */
+}
+
+.privacy-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: var(--white);
+}
+
+.privacy-hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Content Section */
+.policy-content {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.policy-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.policy-section {
+    margin-bottom: 3rem;
+}
+
+.policy-section h2 {
+    color: var(--primary-color);
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.policy-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+}
+
+.policy-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 1.5rem;
+}
+
+.policy-section ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    list-style: disc;
+}
+
+.policy-section li {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 0.5rem;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .privacy-hero {
+        height: 250px;
+    }
+
+    .privacy-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .policy-section h2 {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,172 @@
+/* Luxury Travel Page Specific Styles */
+
+/* Hero Section */
+.luxury-hero {
+    position: relative;
+    height: 400px;
+    background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600&fit=crop');
+    /* Luxury Hotel Pool */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    /* Offset for fixed navbar */
+}
+
+.luxury-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    /* Lighter overlay for luxury feel */
+}
+
+.luxury-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: var(--white);
+}
+
+.luxury-hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+/* Intro Section */
+.intro-section {
+    padding: 4rem 0;
+    /* More white space */
+    background: var(--white);
+    text-align: center;
+}
+
+.intro-section p {
+    font-size: 1.1rem;
+    /* Slightly larger text */
+    line-height: 1.9;
+    color: #333;
+    max-width: 900px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* Featured Offers */
+.featured-offers {
+    padding: 2rem 0 6rem;
+    background: #fff;
+    /* White background for clean look */
+}
+
+.section-heading-center {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.heading-underline {
+    width: 60px;
+    height: 2px;
+    background: var(--accent-color);
+    margin: 0 auto 3rem;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    /* Wider gaps */
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.offer-card {
+    background: var(--white);
+    border: none;
+    /* No border for luxury */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    /* Softer shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.offer-image {
+    width: 100%;
+    height: 280px;
+    /* Taller images */
+    overflow: hidden;
+    position: relative;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+    /* Slower, smoother zoom */
+}
+
+.offer-card:hover .offer-image img {
+    transform: scale(1.08);
+}
+
+.offer-content {
+    padding: 2.5rem 2rem;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.offer-content h3 {
+    color: var(--primary-color);
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.offer-content p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+    .offers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .luxury-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-section {
+        padding: 3rem 1.5rem;
+    }
+}

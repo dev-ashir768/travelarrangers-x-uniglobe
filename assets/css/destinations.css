@@ -1,0 +1,168 @@
+/* Destinations Page Specific Styles */
+
+/* Hero Section */
+.destinations-hero {
+    position: relative;
+    height: 400px;
+    background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1600&fit=crop');
+    /* World View/Plane window or similar */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    /* Offset for fixed navbar */
+}
+
+.destinations-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.destinations-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: var(--white);
+}
+
+.destinations-hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Intro Section */
+.intro-section {
+    padding: 3rem 0;
+    background: var(--white);
+    text-align: center;
+}
+
+.intro-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-weight: 400;
+}
+
+/* Destinations List Section */
+.destinations-list {
+    padding: 5rem 0;
+    background: #f8f9fa;
+}
+
+.region-section {
+    margin-bottom: 4rem;
+}
+
+.region-section:last-child {
+    margin-bottom: 0;
+}
+
+.region-title {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 700;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+    display: inline-flex;
+}
+
+.region-title i {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.dest-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+}
+
+.dest-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(21, 30, 71, 0.08);
+    border-color: var(--accent-color);
+}
+
+.dest-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--accent-color);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.dest-card:hover::before {
+    opacity: 1;
+}
+
+.dest-card h3 {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.dest-card p {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .destinations-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .region-title {
+        font-size: 1.5rem;
+    }
+
+    .destinations-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .intro-section {
+        padding: 2rem 1rem;
+    }
+}
